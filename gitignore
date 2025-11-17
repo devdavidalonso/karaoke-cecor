@@ -1,0 +1,21 @@
+# Dependências e Build do Angular/Node
+/frontend/node_modules/
+/frontend/dist/
+/frontend/npm-debug.log*
+/frontend/.angular/
+
+# Binários e Builds do Go
+/backend/*.exe
+/backend/*.exe~
+/backend/*.dll
+/backend/*.so
+/backend/*.dylib
+/backend/karaoke-backend
+/backend/vendor/
+
+# Arquivos de Sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos do VS Code
+.vscode/
